@@ -2,7 +2,7 @@
 
 Scan **many barcodes in one camera frame**: live AR boxes, batch logging with dedupe, freeze-and-pick, photo import, an editable session list and CSV/JSON export. Installable and works offline.
 
-**Live app: https://bebubi.github.io/bscan/** — open it on your phone to use the camera, or install it to your home screen. It redeploys automatically from `main` through GitHub Pages.
+**Live app: https://bebubi.github.io/bscan/** — open it on your phone to use the camera, or install it to your home screen. It redeploys automatically from `main` through GitHub Pages; [`.github/workflows/pages.yml`](.github/workflows/pages.yml) publishes only the app files.
 
 Formats it guarantees: **UPC-A, EAN-13, Code 128, QR, DataMatrix**. Also requested when available: EAN-8, UPC-E, Code 39/93, ITF, Codabar, PDF417, Aztec.
 
@@ -24,7 +24,7 @@ npm run test:e2e   # headless Chrome + fake camera end-to-end checks (CHROME_PAT
   HOST=0.0.0.0 PORT=8443 TLS_CERT=./192.168.1.20.pem TLS_KEY=./192.168.1.20-key.pem npm start
   ```
 - **Option B: tunnel.** Run any HTTPS tunnel to port 8080.
-- **Option C: deploy.** Upload the folder as static files to any HTTPS host. Deploy these: `index.html styles.css manifest.webmanifest sw.js icons/ src/ vendor/`.
+- **Option C: deploy.** Upload the folder as static files to any HTTPS host. Deploy these: `index.html styles.css manifest.webmanifest sw.js icons/ src/ vendor/` (the Pages workflow publishes exactly these).
 
 To install it as an app, use "Add to Home Screen" (iOS) or "Install app" (Chrome/Edge).
 
