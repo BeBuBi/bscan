@@ -2,6 +2,8 @@
 
 Scan **many barcodes in one camera frame**: live AR boxes, batch logging with dedupe, freeze-and-pick, photo import, an editable session list and CSV/JSON export. Installable and works offline.
 
+**Live app: https://bebubi.github.io/bscan/** — open it on your phone to use the camera, or install it to your home screen. It redeploys automatically from `main` through GitHub Pages.
+
 Formats it guarantees: **UPC-A, EAN-13, Code 128, QR, DataMatrix**. Also requested when available: EAN-8, UPC-E, Code 39/93, ITF, Codabar, PDF417, Aztec.
 
 ## Setup
