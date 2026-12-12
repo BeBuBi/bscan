@@ -1,0 +1,19 @@
+{
+  "name": "bscan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-barcode scanner PWA (live batch + freeze/photo capture)",
+  "type": "module",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "postinstall": "node scripts/vendor.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "node test/e2e/run.mjs"
+  },
+  "devDependencies": {
+    "barcode-detector": "3.2.6",
+    "puppeteer-core": "^26.1.0",
+    "zxing-wasm": "3.1.9"
+  }
+}

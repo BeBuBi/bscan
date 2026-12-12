@@ -1,0 +1,11 @@
+Build a pwa web app that scans multiple barcodes at once from a live camera feed and supports batch/photo capture.
+
+Requirements:
+1. Multi-barcode detection: Detect and decode multiple 1D and 2D barcodes (UPC-A, EAN-13, Code 128, QR, DataMatrix) in a single frame [0.7.2, 0.7.7]. Draw live bounding boxes/AR overlays over each detected code with its format and value [0.7.6, 0.7.7].
+2. Deduplication & cooldown: Prevent duplicate logging from rapid consecutive frames using a configurable cooldown (e.g., 1.5s) while still showing active overlays.
+3. Modes:
+   - Live batch scan (continuous capture into a session list)
+   - Freeze/snapshot scan (pause frame to tap-select specific codes)
+4. Session list & export: Show scan count, timestamp, format, editable quantity, manual add, delete/clear, local persistence, and CSV/JSON export.
+5. UX & edge cases: Camera permission handling, torch/flashlight toggle, rear-camera selection, audio/haptic feedback on new codes, and graceful fallback if multi-barcode APIs are unsupported.
+6. Architecture: Keep scanning logic decoupled from UI. Include setup instructions, library/SDK choices (and trade-offs), and a "done check" listing what you verified and any limitations.
